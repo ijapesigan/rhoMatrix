@@ -1,9 +1,7 @@
 ## ---- test-rhoMatrix-rhoof-sigma
 lapply(
   X = 1,
-  FUN = function(i,
-                 text,
-                 tol) {
+  FUN = function(i, text, tol) {
     testthat::skip_on_cran()
     message(text)
     sigmacap <- stats::cov(x = datasets::mtcars[, c("mpg", "wt", "hp")])
